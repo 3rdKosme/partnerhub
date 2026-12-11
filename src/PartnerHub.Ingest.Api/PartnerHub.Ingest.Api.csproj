@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\PartnerHub.Contracts\PartnerHub.Contracts.csproj" />
+    <ProjectReference Include="..\PartnerHub.Domain\PartnerHub.Domain.csproj" />
+    <ProjectReference Include="..\PartnerHub.BuildingBlocks\PartnerHub.BuildingBlocks.csproj" />
+    <ProjectReference Include="..\PartnerHub.ServiceDefaults\PartnerHub.ServiceDefaults.csproj" />
+  </ItemGroup>
+
+</Project>

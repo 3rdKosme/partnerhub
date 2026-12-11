@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <UserSecretsId>dotnet-PartnerHub.Processor.Worker-0122b7bb-ecbb-4569-aba4-7e4e9a2ae9e1</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.10" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PartnerHub.Contracts\PartnerHub.Contracts.csproj" />
+    <ProjectReference Include="..\PartnerHub.Domain\PartnerHub.Domain.csproj" />
+    <ProjectReference Include="..\PartnerHub.BuildingBlocks\PartnerHub.BuildingBlocks.csproj" />
+    <ProjectReference Include="..\PartnerHub.ServiceDefaults\PartnerHub.ServiceDefaults.csproj" />
+  </ItemGroup>
+</Project>

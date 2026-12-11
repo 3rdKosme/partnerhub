@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PartnerHub.AppHost/PartnerHub.AppHost.csproj" />
+    <Project Path="src/PartnerHub.BuildingBlocks/PartnerHub.BuildingBlocks.csproj" />
+    <Project Path="src/PartnerHub.Contracts/PartnerHub.Contracts.csproj" />
+    <Project Path="src/PartnerHub.Domain/PartnerHub.Domain.csproj" />
+    <Project Path="src/PartnerHub.Ingest.Api/PartnerHub.Ingest.Api.csproj" />
+    <Project Path="src/PartnerHub.Partner.Mock/PartnerHub.Partner.Mock.csproj" />
+    <Project Path="src/PartnerHub.Processor.Worker/PartnerHub.Processor.Worker.csproj" />
+    <Project Path="src/PartnerHub.Query.Api/PartnerHub.Query.Api.csproj" />
+    <Project Path="src/PartnerHub.ServiceDefaults/PartnerHub.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PartnerHub.IntegrationTests/PartnerHub.IntegrationTests.csproj" />
+    <Project Path="tests/PartnerHub.UnitTests/PartnerHub.UnitTests.csproj" />
+  </Folder>
+</Solution>
