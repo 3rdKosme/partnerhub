@@ -1,7 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
   <ItemGroup>
-    <ProjectReference Include="..\PartnerHub.Contracts\PartnerHub.Contracts.csproj" />
     <ProjectReference Include="..\PartnerHub.ServiceDefaults\PartnerHub.ServiceDefaults.csproj" />
   </ItemGroup>
 
